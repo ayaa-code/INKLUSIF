@@ -1,0 +1,146 @@
+[
+  {
+    "id": "8b09475242a21188",
+    "submittedAt": "2026-12-08T01:07:32.475Z",
+    "nickname": "fezz",
+    "answers": [
+      "A",
+      "C",
+      "B",
+      "C",
+      "D",
+      "B",
+      "C",
+      "B",
+      "C",
+      "A"
+    ],
+    "correctCount": 4,
+    "questionCount": 10,
+    "knowledgeScore": 40,
+    "answerKey": [
+      {
+        "number": 1,
+        "key": "B",
+        "explanation": "Simbol bentuk rumah di sisi atas papan menandakan posisi awal atau lokasi Rumah."
+      },
+      {
+        "number": 2,
+        "key": "A",
+        "explanation": "Urutan simbol Rumah, Universitas, Supermarket, Taman, lalu Pasar sesuai rute yang ditelusuri."
+      },
+      {
+        "number": 3,
+        "key": "C",
+        "explanation": "Total garis adalah 12 + 4 = 16 garis."
+      },
+      {
+        "number": 4,
+        "key": "C",
+        "explanation": "Jarak tempuh adalah 16 garis × 5 meter = 80 meter."
+      },
+      {
+        "number": 5,
+        "key": "B",
+        "explanation": "Perpindahan dihitung dengan teorema Pythagoras: √(15² + 20²) = 25 meter."
+      },
+      {
+        "number": 6,
+        "key": "B",
+        "explanation": "Jarak kedua jalur berbeda, tetapi titik awal dan akhir yang sama menghasilkan perpindahan sama 15 meter."
+      },
+      {
+        "number": 7,
+        "key": "C",
+        "explanation": "Waktu = jarak ÷ kelajuan = 30 m ÷ 0,6 m/s = 50 detik."
+      },
+      {
+        "number": 8,
+        "key": "A",
+        "explanation": "Kelajuan Rumah Sakit–Sekolah = 25 ÷ 25 = 1 m/s; Sekolah–Stasiun = 30 ÷ 50 = 0,6 m/s."
+      },
+      {
+        "number": 9,
+        "key": "A",
+        "explanation": "Rute langsung 35 meter lebih pendek daripada rute memutar 105 meter, sehingga waktunya lebih singkat."
+      },
+      {
+        "number": 10,
+        "key": "A",
+        "explanation": "Saat kembali ke titik awal, perpindahan adalah nol, sedangkan jarak tempuh tetap dihitung dari panjang lintasan."
+      }
+    ]
+  },
+  {
+    "id": "85e6b3931d2d690a",
+    "submittedAt": "2026-12-08T01:15:09.316Z",
+    "nickname": "fezz",
+    "answers": [
+      "A",
+      "C",
+      "D",
+      "D",
+      "C",
+      "C",
+      "B",
+      "B",
+      "D",
+      "B"
+    ],
+    "correctCount": 0,
+    "questionCount": 10,
+    "knowledgeScore": 0,
+    "answerKey": [
+      {
+        "number": 1,
+        "key": "B",
+        "explanation": "Simbol bentuk rumah di sisi atas papan menandakan posisi awal atau lokasi Rumah."
+      },
+      {
+        "number": 2,
+        "key": "A",
+        "explanation": "Urutan simbol Rumah, Universitas, Supermarket, Taman, lalu Pasar sesuai rute yang ditelusuri."
+      },
+      {
+        "number": 3,
+        "key": "C",
+        "explanation": "Total garis adalah 12 + 4 = 16 garis."
+      },
+      {
+        "number": 4,
+        "key": "C",
+        "explanation": "Jarak tempuh adalah 16 garis × 5 meter = 80 meter."
+      },
+      {
+        "number": 5,
+        "key": "B",
+        "explanation": "Perpindahan dihitung dengan teorema Pythagoras: √(15² + 20²) = 25 meter."
+      },
+      {
+        "number": 6,
+        "key": "B",
+        "explanation": "Jarak kedua jalur berbeda, tetapi titik awal dan akhir yang sama menghasilkan perpindahan sama 15 meter."
+      },
+      {
+        "number": 7,
+        "key": "C",
+        "explanation": "Waktu = jarak ÷ kelajuan = 30 m ÷ 0,6 m/s = 50 detik."
+      },
+      {
+        "number": 8,
+        "key": "A",
+        "explanation": "Kelajuan Rumah Sakit–Sekolah = 25 ÷ 25 = 1 m/s; Sekolah–Stasiun = 30 ÷ 50 = 0,6 m/s."
+      },
+      {
+        "number": 9,
+        "key": "A",
+        "explanation": "Rute langsung 35 meter lebih pendek daripada rute memutar 105 meter, sehingga waktunya lebih singkat."
+      },
+      {
+        "number": 10,
+        "key": "A",
+        "explanation": "Saat kembali ke titik awal, perpindahan adalah nol, sedangkan jarak tempuh tetap dihitung dari panjang lintasan."
+      }
+    ]
+  }
+]

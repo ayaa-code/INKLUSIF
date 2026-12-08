@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f0ff">
+    <meta name="description" content="LKPD Digital Fisika yang ramah audio dan keyboard untuk belajar posisi, jarak, dan perpindahan.">
+    <title>Ruang Fisika — LKPD Digital</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Lewati ke konten utama</a>
+    <header class="site-header">
+      <a class="brand" href="#" id="brandHome" aria-label="Ruang Fisika, kembali ke Beranda">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>Ruang Fisika</span>
+      </a>
+      <div class="header-actions">
+        <button class="button button-home" id="previousPageButton" type="button" hidden>
+          <span aria-hidden="true">←</span> Halaman sebelumnya
+        </button>
+        <button class="button button-home" id="headerHome" type="button" hidden>
+          <span aria-hidden="true">⌂</span> Kembali ke Beranda
+        </button>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section id="homeView" aria-labelledby="homeTitle">
+        <div class="welcome-card">
+          <p class="eyebrow">Belajar bersama, selangkah demi selangkah</p>
+          <h1 id="homeTitle">Halo, teman Fisika! <span aria-hidden="true">🌷</span></h1>
+          <p class="welcome-copy">Di sini kita akan mengenal posisi, jarak, dan perpindahan lewat cerita, suara, dan pengalaman nyata. Pilih satu ruang belajar untuk mulai.</p>
+          <button class="button button-audio" id="welcomeAudio" type="button">
+            <span aria-hidden="true">▶</span> Dengarkan sambutan
+          </button>
+        </div>
+
+        <section class="feature-section" aria-labelledby="featureTitle">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Pilih ruang belajar</p>
+              <h2 id="featureTitle">Mau mulai dari mana?</h2>
+            </div>
+            <p class="section-hint">Enam pilihan, satu langkah pada satu waktu.</p>
+          </div>
+          <div class="feature-grid" id="featureGrid" aria-label="Enam fitur utama"></div>
+        </section>
+      </section>
+
+      <section id="featureView" aria-labelledby="pageTitle" hidden>
+        <div class="feature-topline">
+          <p class="eyebrow" id="featureLabel"></p>
+          <label class="auto-read-control">
+            <input id="autoRead" type="checkbox">
+            <span>Bacakan bagian otomatis</span>
+          </label>
+        </div>
+        <article class="content-card" id="contentCard">
+          <div class="progress-row">
+            <span class="progress-label" id="sectionProgress"></span>
+            <div class="progress-track" id="progressTrack" role="progressbar" aria-label="Kemajuan bagian" aria-valuemin="1" aria-valuemax="1" aria-valuenow="1">
+              <span id="progressFill"></span>
+            </div>
+          </div>
+          <h1 id="pageTitle" tabindex="-1"></h1>
+          <div id="pageContent"></div>
+        </article>
+        <nav class="section-navigation" aria-label="Navigasi bagian">
+          <button class="button button-secondary" id="previousButton" type="button">← Sebelumnya</button>
+          <button class="button button-primary" id="nextButton" type="button">Selanjutnya →</button>
+        </nav>
+      </section>
+    </main>
+
+    <aside class="audio-dock" aria-label="Kontrol audio">
+      <div class="audio-status" id="audioStatus" role="status" aria-live="polite">Audio siap. Pilih “Putar narasi” untuk mendengarkan.</div>
+      <div class="audio-controls">
+        <button class="audio-button audio-play" id="playAudio" type="button" aria-label="Putar narasi bagian">▶ <span>Putar narasi</span></button>
+        <button class="audio-button" id="pauseAudio" type="button" aria-label="Jeda audio">Ⅱ <span>Jeda</span></button>
+        <button class="audio-button" id="resumeAudio" type="button" aria-label="Lanjutkan audio">▶ <span>Lanjutkan</span></button>
+        <button class="audio-button" id="repeatAudio" type="button" aria-label="Ulangi audio">↻ <span>Ulangi</span></button>
+        <button class="audio-button" id="stopAudio" type="button" aria-label="Hentikan audio">■ <span>Hentikan</span></button>
+        <label class="speed-control" for="audioSpeed">Kecepatan
+          <select id="audioSpeed" aria-label="Kecepatan audio">
+            <option value="0.8">Pelan</option>
+            <option value="1" selected>Normal</option>
+            <option value="1.15">Agak cepat</option>
+          </select>
+        </label>
+      </div>
+      <section class="voice-controls" aria-label="Pengenalan perintah suara">
+        <button class="audio-button" id="voiceCommandToggle" type="button" aria-label="Aktifkan pengenalan perintah suara" aria-pressed="false" aria-describedby="voiceStatus">
+          🎙️ <span>Aktifkan perintah suara</span>
+        </button>
+        <p class="voice-status" id="voiceStatus" role="status" aria-live="polite">Perintah suara nonaktif. Setelah mikrofon aktif, coba “Halaman Selanjutnya”, “Soal berikutnya”, atau “Pilih A”.</p>
+      </section>
+    </aside>
+
+    <div class="sr-only" id="pageAnnouncement" role="status" aria-live="polite" aria-atomic="true"></div>
+    <footer class="site-footer">
+      <span>Dibuat untuk belajar dengan suara, sentuhan, dan rasa ingin tahu.</span>
+      <span>Tekan angka <kbd>1</kbd>–<kbd>6</kbd> untuk memilih fitur · <kbd>Esc</kbd> untuk Beranda</span>
+    </footer>
+  </body>
+</html>
